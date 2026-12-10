@@ -45,7 +45,7 @@ Before running this project locally, ensure you have the following installed:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/price-quotation-app.git
+   git clone https://github.com/shagiya17/price-quotation-app.git
    cd price-quotation-app
    ```
 
